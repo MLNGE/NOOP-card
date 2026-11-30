@@ -1,6 +1,6 @@
 {
   "name": "noop-card",
-  "version": "2.1.2",
+  "version": "1.5.1",
   "private": true,
   "description": "Compact Home Assistant Lovelace card for NOOP health metrics.",
   "scripts": {
